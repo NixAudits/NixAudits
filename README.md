@@ -21,7 +21,7 @@
 
 ## Track record
 
-31 private vulnerability reports across 10 projects — **5 high / 26 medium**, 18 currently in active triage00.. No criticals claimed unless fully confirmed; nothing submitted below medium.
+31 private vulnerability reports across 10 projects — **5 high / 26 medium**, 18 currently in active triage. No criticals claimed unless fully confirmed; nothing submitted below medium.
 
 | Project | Advisory | Severity | Status | Summary |
 |---|---|---|---|---|
