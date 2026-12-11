@@ -29,9 +29,9 @@
 
 ## Track record
 
-31 private vulnerability reports across 10 projects — **5 high / 26 medium**, 16 currently in active triage. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+39 private vulnerability reports across 13 projects — **6 high / 33 medium**, 24 currently in active triage. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
-*Nothing published yet — the pipeline only lists advisories once a maintainer publishes them. 16 reports are currently in active triage; they appear here the moment they go public.*
+*Nothing published yet — the pipeline only lists advisories once a maintainer publishes them. 24 reports are currently in active triage; they appear here the moment they go public.*
 
 *Statuses update automatically as maintainers act. Closed-as-duplicate reports were folded into the maintainer's consolidated advisory — see the linked threads.*
 
