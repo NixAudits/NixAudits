@@ -27,6 +27,14 @@
 - **Around the clock** — the box runs 24/7: when the pipeline is empty, the next audit wave (3 fresh targets) starts automatically.
 - **On any state change** — this page's index regenerates automatically from live GitHub data.
 
+## Stats
+
+- **Reports submitted:** 89 across 36 projects
+- **Decided:** 38 — **accepted 8 (21%)** · duplicates 24 (63%) · rejected / N/A 6 (16%)
+- **Credited in consolidated advisories:** 4 (duplicates folded into a published advisory with our name in credits)
+- **Success rate (accepted or credited / decided):** 12/38 = **32%**
+- **Still in triage:** 51 · **draft:** 7 · **published:** 1 · **CVEs:** 0
+
 ## Track record
 
 89 private vulnerability reports across 36 projects — **12 high / 75 medium**, 51 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
