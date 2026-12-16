@@ -30,14 +30,14 @@
 ## Stats
 
 - **Reports submitted:** 92 across 38 projects
-- **Decided:** 38 — **accepted 8 (21%)** · duplicates 24 (63%) · rejected / N/A 6 (16%)
+- **Decided:** 40 — **accepted 8 (20%)** · duplicates 24 (60%) · rejected / N/A 8 (20%)
 - **Credited in consolidated advisories:** 4 (duplicates folded into a published advisory with our name in credits)
-- **Success rate (accepted or credited / decided):** 12/38 = **32%**
-- **Still in triage:** 54 · **draft:** 7 · **published:** 1 · **CVEs:** 0
+- **Success rate (accepted or credited / decided):** 12/40 = **30%**
+- **Still in triage:** 52 · **draft:** 7 · **published:** 1 · **CVEs:** 0
 
 ## Track record
 
-92 private vulnerability reports across 38 projects — **12 high / 78 medium**, 54 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+92 private vulnerability reports across 38 projects — **12 high / 78 medium**, 52 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Kanboard — 1 published
 
