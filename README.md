@@ -29,9 +29,11 @@
 
 ## Track record
 
-89 private vulnerability reports across 36 projects — **12 high / 75 medium**, 51 currently in active triage. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+89 private vulnerability reports across 36 projects — **12 high / 75 medium**, 51 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
-*Nothing published yet — the pipeline only lists advisories once a maintainer publishes them. 51 reports are currently in active triage; they appear here the moment they go public.*
+### Kanboard — 1 published
+
+- [GHSA-cjm3-hw2x-64jv](https://github.com/kanboard/kanboard/security/advisories/GHSA-cjm3-hw2x-64jv) · medium — Project managers can create user accounts with arbitrary column values…
 
 *Statuses update automatically as maintainers act. Closed-as-duplicate reports were folded into the maintainer's consolidated advisory — see the linked threads.*
 
