@@ -33,15 +33,28 @@
 - **Decided:** 46 — **accepted 8 (17%)** · duplicates 29 (63%) · rejected / N/A 9 (20%)
 - **Credited in consolidated advisories:** 4 (duplicates folded into a published advisory with our name in credits)
 - **Success rate (accepted or credited / decided):** 12/46 = **26%**
-- **Still in triage:** 79 · **draft:** 7 · **published:** 1 · **CVEs:** 0
+- **Still in triage:** 79 · **draft:** 7 · **published:** 1 · **credited:** 4 · **CVEs:** 0
 
 ## Track record
 
 125 private vulnerability reports across 47 projects — **19 high / 104 medium**, 79 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
+### Published (authored)
+
 ### Kanboard — 1 published
 
 - [GHSA-cjm3-hw2x-64jv](https://github.com/kanboard/kanboard/security/advisories/GHSA-cjm3-hw2x-64jv) · medium — Project managers can create user accounts with arbitrary column values…
+
+### Credited in maintainer advisories
+
+Published advisories consolidated by maintainers that list **NixAudits** in their credits — 4 total.
+
+### Portainer — 4 credited
+
+- [GHSA-jx29-p68r-pvh9](https://github.com/portainer/portainer/security/advisories/GHSA-jx29-p68r-pvh9) · **high** — Missing authorization on container recreate endpoint allows persistent… · *credited*
+- [GHSA-mhqc-qgwm-mhch](https://github.com/portainer/portainer/security/advisories/GHSA-mhqc-qgwm-mhch) · medium — Portainer CE Docker proxy: non-administrators can run network prune… · *credited*
+- [GHSA-6r22-33xp-p9xp](https://github.com/portainer/portainer/security/advisories/GHSA-6r22-33xp-p9xp) · medium — Missing template-level authorization in custom template Git fetch… · *credited*
+- [GHSA-26rq-47jh-jrgv](https://github.com/portainer/portainer/security/advisories/GHSA-26rq-47jh-jrgv) · medium — Stack Migration Lacks Target Endpoint Authorization… · *credited*
 
 *Statuses update automatically as maintainers act. Closed-as-duplicate reports were folded into the maintainer's consolidated advisory — see the linked threads.*
 
