@@ -32,22 +32,22 @@
 ## Stats
 
 - **Reports submitted:** 125 across 47 projects
-- **Decided:** 46 — **accepted 8 (17%)** · duplicates 29 (63%) · rejected / N/A 9 (20%)
+- **Decided:** 47 — **accepted 8 (17%)** · duplicates 30 (64%) · rejected / N/A 9 (19%)
 - **Credited in consolidated advisories:** 4 (duplicates folded into a published advisory with our name in credits)
-- **Success rate (accepted or credited / decided):** 12/46 = **26%**
-- **Still in triage:** 79 · **draft:** 7 · **published:** 1 · **credited:** 4 · **CVEs:** 0
+- **Success rate (accepted or credited / decided):** 12/47 = **26%**
+- **Still in triage:** 78 · **draft:** 7 · **published:** 1 · **credited:** 4 · **CVEs:** 0
 
 ## Track record
 
-125 private vulnerability reports across 47 projects — **17 high / 106 medium**, 79 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+125 private vulnerability reports across 47 projects — **17 high / 106 medium**, 78 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (46)
+    title Decided reports (47)
     "Accepted" : 8
-    "Duplicate" : 29
+    "Duplicate" : 30
     "Rejected / N/A" : 9
 ```
 
@@ -84,7 +84,7 @@ pie showData
 | Woodpecker CI | 7 | 2 | 7 | 0 | 0 |
 | Portainer | 7 | 1 | 0 | 1 | 0 |
 | Gitea | 5 | 1 | 0 | 0 | 0 |
-| Mastodon | 5 | 1 | 5 | 0 | 0 |
+| Mastodon | 5 | 1 | 4 | 0 | 0 |
 | Misskey | 5 | 0 | 5 | 0 | 0 |
 | Cloudreve | 4 | 1 | 4 | 0 | 0 |
 | Rocket.Chat | 4 | 1 | 4 | 0 | 0 |
