@@ -32,23 +32,23 @@
 ## Stats
 
 - **Reports submitted:** 125 across 47 projects
-- **Decided:** 51 — **accepted 11 (22%)** · duplicates 30 (59%) · rejected / N/A 10 (20%)
+- **Decided:** 52 — **accepted 11 (21%)** · duplicates 30 (58%) · rejected / N/A 11 (21%)
 - **Credited in consolidated advisories:** 4 (duplicates folded into a published advisory with our name in credits)
-- **Success rate (accepted or credited / decided):** 15/51 = **29%**
-- **Still in triage:** 74 · **draft:** 10 · **published:** 1 · **credited:** 4 · **CVEs:** 0
+- **Success rate (accepted or credited / decided):** 15/52 = **29%**
+- **Still in triage:** 73 · **draft:** 10 · **published:** 1 · **credited:** 4 · **CVEs:** 0
 
 ## Track record
 
-125 private vulnerability reports across 47 projects — **17 high / 106 medium**, 74 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+125 private vulnerability reports across 47 projects — **17 high / 106 medium**, 73 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (51)
+    title Decided reports (52)
     "Accepted" : 11
     "Duplicate" : 30
-    "Rejected / N/A" : 10
+    "Rejected / N/A" : 11
 ```
 
 ```mermaid
@@ -89,7 +89,7 @@ pie showData
 | Cloudreve | 4 | 1 | 4 | 0 | 0 |
 | Rocket.Chat | 4 | 1 | 4 | 0 | 0 |
 | Shiori | 4 | 1 | 4 | 0 | 0 |
-| Stalwart | 4 | 1 | 1 | 3 | 0 |
+| Stalwart | 4 | 1 | 0 | 3 | 0 |
 | Kanboard | 4 | 0 | 0 | 1 | 1 |
 | Netdata | 4 | 0 | 4 | 0 | 0 |
 | Strapi | 4 | 0 | 0 | 1 | 0 |
