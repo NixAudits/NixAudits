@@ -32,21 +32,21 @@
 ## Stats
 
 - **Reports submitted:** 145 across 53 projects
-- **Decided:** 54 — **accepted 11 (20%)** · duplicates 30 (56%) · rejected / N/A 13 (24%)
+- **Decided:** 58 — **accepted 15 (26%)** · duplicates 30 (52%) · rejected / N/A 13 (22%)
 - **Credited in consolidated advisories:** 4 (duplicates folded into a published advisory with our name in credits)
-- **Success rate (accepted or credited / decided):** 15/54 = **28%**
-- **Still in triage:** 91 · **draft:** 10 · **published:** 1 · **credited:** 4 · **CVEs:** 0
+- **Success rate (accepted or credited / decided):** 19/58 = **33%**
+- **Still in triage:** 87 · **draft:** 14 · **published:** 1 · **credited:** 4 · **CVEs:** 0
 
 ## Track record
 
-145 private vulnerability reports across 53 projects — **23 high / 119 medium**, 91 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+145 private vulnerability reports across 53 projects — **23 high / 119 medium**, 87 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (54)
-    "Accepted" : 11
+    title Decided reports (58)
+    "Accepted" : 15
     "Duplicate" : 30
     "Rejected / N/A" : 13
 ```
@@ -86,7 +86,7 @@ pie showData
 | Woodpecker CI | 7 | 2 | 7 | 0 | 0 |
 | Portainer | 7 | 1 | 0 | 1 | 0 |
 | Mastodon | 6 | 1 | 4 | 0 | 0 |
-| SeaweedFS | 5 | 3 | 5 | 0 | 0 |
+| SeaweedFS | 5 | 3 | 1 | 4 | 0 |
 | Gitea | 5 | 1 | 0 | 0 | 0 |
 | Misskey | 5 | 0 | 3 | 0 | 0 |
 | Cloudreve | 4 | 1 | 4 | 0 | 0 |
