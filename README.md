@@ -32,23 +32,23 @@
 ## Stats
 
 - **Reports submitted:** 145 across 53 projects
-- **Decided:** 52 — **accepted 11 (21%)** · duplicates 30 (58%) · rejected / N/A 11 (21%)
+- **Decided:** 53 — **accepted 11 (21%)** · duplicates 30 (57%) · rejected / N/A 12 (23%)
 - **Credited in consolidated advisories:** 4 (duplicates folded into a published advisory with our name in credits)
-- **Success rate (accepted or credited / decided):** 15/52 = **29%**
-- **Still in triage:** 93 · **draft:** 10 · **published:** 1 · **credited:** 4 · **CVEs:** 0
+- **Success rate (accepted or credited / decided):** 15/53 = **28%**
+- **Still in triage:** 92 · **draft:** 10 · **published:** 1 · **credited:** 4 · **CVEs:** 0
 
 ## Track record
 
-145 private vulnerability reports across 53 projects — **23 high / 120 medium**, 93 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+145 private vulnerability reports across 53 projects — **23 high / 120 medium**, 92 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (52)
+    title Decided reports (53)
     "Accepted" : 11
     "Duplicate" : 30
-    "Rejected / N/A" : 11
+    "Rejected / N/A" : 12
 ```
 
 ```mermaid
@@ -88,7 +88,7 @@ pie showData
 | Mastodon | 6 | 1 | 4 | 0 | 0 |
 | SeaweedFS | 5 | 3 | 5 | 0 | 0 |
 | Gitea | 5 | 1 | 0 | 0 | 0 |
-| Misskey | 5 | 0 | 5 | 0 | 0 |
+| Misskey | 5 | 0 | 4 | 0 | 0 |
 | Cloudreve | 4 | 1 | 4 | 0 | 0 |
 | Gotenberg | 4 | 1 | 4 | 0 | 0 |
 | Rocket.Chat | 4 | 1 | 4 | 0 | 0 |
