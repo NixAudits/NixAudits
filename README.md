@@ -32,11 +32,11 @@
 ## Stats
 
 - **Reports submitted:** 169 across 59 projects
-- **Decided:** 63 — **accepted 19 (30%)** · duplicates 30 (48%) · rejected / N/A 14 (22%)
-- **Credited in consolidated advisories:** 4 (duplicates folded into a published advisory with our name in credits)
+- **Decided:** 64 — **accepted 19 (30%)** · duplicates 31 (48%) · rejected / N/A 14 (22%)
+- **Credited in consolidated advisories:** 5 (duplicates folded into a published advisory with our name in credits)
 - **Credit invitations accepted:** 172 (reporter credit accepted on our reports and on maintainer advisories that credit us)
-- **Success rate (accepted or credited / decided):** 23/63 = **37%**
-- **Still in triage:** 106 · **draft:** 18 · **published:** 1 · **credited:** 4 · **CVEs:** 0
+- **Success rate (accepted or credited / decided):** 24/64 = **38%**
+- **Still in triage:** 105 · **draft:** 18 · **published:** 1 · **credited:** 4 · **CVEs:** 0
 
 ## CVEs
 
@@ -47,15 +47,15 @@ Those are the next publications; the first CVEs will show up in this table the m
 
 ## Track record
 
-169 private vulnerability reports across 59 projects — **26 high / 140 medium**, 106 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+169 private vulnerability reports across 59 projects — **26 high / 140 medium**, 105 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (63)
+    title Decided reports (64)
     "Accepted" : 19
-    "Duplicate" : 30
+    "Duplicate" : 31
     "Rejected / N/A" : 14
 ```
 
