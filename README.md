@@ -37,6 +37,13 @@
 - **Success rate (accepted or credited / decided):** 19/58 = **33%**
 - **Still in triage:** 89 · **draft:** 14 · **published:** 1 · **credited:** 4 · **CVEs:** 0
 
+## CVEs
+
+**No CVE assigned yet.** A CVE is requested by the maintainer at publication time (GitHub acts as CNA), so CVEs land together with the public advisories.
+
+**14 reports are already accepted and in draft — fix in progress:** SeaweedFS 4 · Duplicati 3 · Stalwart 3 · Portainer 1 · Strapi 1 · Umami 1 · Vikunja 1.
+Those are the next publications; the first CVEs will show up in this table the moment they ship.
+
 ## Track record
 
 147 private vulnerability reports across 53 projects — **23 high / 121 medium**, 89 currently in active triage, 1 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
