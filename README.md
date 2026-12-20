@@ -34,7 +34,7 @@
 - **Reports submitted:** 173 across 61 projects
 - **Decided:** 66 — **accepted 19 (29%)** · duplicates 31 (47%) · rejected / N/A 16 (24%)
 - **Credited in consolidated advisories:** 5 (duplicates folded into a published advisory with our name in credits)
-- **Credit invitations accepted:** 175 (reporter credit accepted on our reports and on maintainer advisories that credit us)
+- **Credit invitations accepted:** 177 (reporter credit accepted on our reports and on maintainer advisories that credit us)
 - **Success rate (accepted or credited / decided):** 24/66 = **36%**
 - **Still in triage:** 107 · **draft:** 18 · **published:** 1 · **credited:** 4 · **CVEs:** 0
 
