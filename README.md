@@ -32,33 +32,33 @@
 ## Stats
 
 - **Reports submitted:** 176 across 62 projects
-- **Decided:** 67 — **accepted 19 (28%)** · duplicates 31 (46%) · rejected / N/A 17 (25%)
+- **Decided:** 69 — **accepted 20 (29%)** · duplicates 31 (45%) · rejected / N/A 18 (26%)
 - **Credited in consolidated advisories:** 5 (duplicates folded into a published advisory with our name in credits)
 - **Credit invitations accepted:** 180 (reporter credit accepted on our reports and on maintainer advisories that credit us)
-- **Success rate (accepted or credited / decided):** 24/67 = **36%**
-- **Still in triage:** 109 · **draft:** 17 · **published:** 2 · **credited:** 4 · **CVEs:** 0
+- **Success rate (accepted or credited / decided):** 25/69 = **36%**
+- **Still in triage:** 107 · **draft:** 18 · **published:** 2 · **credited:** 4 · **CVEs:** 0
 
 ## CVEs
 
 **No CVE assigned yet.** A CVE is requested by the maintainer at publication time (GitHub acts as CNA), so CVEs land together with the public advisories.
 
-**17 reports are already accepted and in draft — fix in progress:** SeaweedFS 7 · Duplicati 3 · Stalwart 3 · Portainer 1 · Strapi 1 · Umami 1 · Vikunja 1.
+**18 reports are already accepted and in draft — fix in progress:** SeaweedFS 7 · Duplicati 3 · Stalwart 3 · Netdata 1 · Portainer 1 · Strapi 1 · Umami 1 · Vikunja 1.
 Those are the next publications; the first CVEs will show up in this table the moment they ship.
 
 **10 CVE requests already submitted** (maintainer asked GitHub, assignment pending): SeaweedFS 7 · Stalwart 2 · Vikunja 1.
 
 ## Track record
 
-176 private vulnerability reports across 62 projects — **30 high / 143 medium**, 109 currently in active triage, 2 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+176 private vulnerability reports across 62 projects — **30 high / 142 medium**, 107 currently in active triage, 2 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (67)
-    "Accepted" : 19
+    title Decided reports (69)
+    "Accepted" : 20
     "Duplicate" : 31
-    "Rejected / N/A" : 17
+    "Rejected / N/A" : 18
 ```
 
 ```mermaid
@@ -66,8 +66,8 @@ pie showData
     title Severity (176 reports)
     "Critical" : 1
     "High" : 30
-    "Medium" : 143
-    "Low" : 2
+    "Medium" : 142
+    "Low" : 3
 ```
 
 ### Reports per day
