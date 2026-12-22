@@ -32,11 +32,11 @@
 ## Stats
 
 - **Reports submitted:** 187 across 63 projects
-- **State:** 103 in triage · 20 accepted / draft (fix in progress) · 7 published · 57 closed
-- **Outcomes (84 decided):** **accepted 27 (32%)** · duplicates 33 (39%, 5 folded into a published advisory that credits us) · rejected / N/A 24 (29%)
-- **Success rate (accepted or credited / decided):** 32/84 = **38%**
+- **State:** 102 in triage · 20 accepted / draft (fix in progress) · 7 published · 58 closed
+- **Outcomes (85 decided):** **accepted 27 (32%)** · duplicates 33 (39%, 5 folded into a published advisory that credits us) · rejected / N/A 25 (29%)
+- **Success rate (accepted or credited / decided):** 32/85 = **38%**
 - **Published advisories (NixAudits credited):** 12 — 7 authored by NixAudits · 5 maintainer advisories
-- **Credit invitations accepted:** 191 (reporter credit accepted; visible publicly only once the advisory is published)
+- **Credit invitations accepted:** 193 (reporter credit accepted; visible publicly only once the advisory is published)
 - **CVEs:** 0
 
 ## CVEs
@@ -50,16 +50,16 @@ Those are the next publications; the first CVEs will show up in this table the m
 
 ## Track record
 
-187 private vulnerability reports across 63 projects — **30 high / 153 medium**, 103 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+187 private vulnerability reports across 63 projects — **30 high / 153 medium**, 102 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (84)
+    title Decided reports (85)
     "Accepted" : 27
     "Duplicate" : 33
-    "Rejected / N/A" : 24
+    "Rejected / N/A" : 25
 ```
 
 ```mermaid
