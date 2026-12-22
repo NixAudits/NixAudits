@@ -32,9 +32,9 @@
 ## Stats
 
 - **Reports submitted:** 191 across 65 projects
-- **State:** 105 in triage · 20 accepted / draft (fix in progress) · 7 published · 59 closed
-- **Outcomes (86 decided):** **accepted 27 (31%)** · duplicates 33 (38%, 5 folded into a published advisory that credits us) · rejected / N/A 26 (30%)
-- **Success rate (accepted or credited / decided):** 32/86 = **37%**
+- **State:** 102 in triage · 20 accepted / draft (fix in progress) · 7 published · 62 closed
+- **Outcomes (89 decided):** **accepted 27 (30%)** · duplicates 34 (38%, 5 folded into a published advisory that credits us) · rejected / N/A 28 (31%)
+- **Success rate (accepted or credited / decided):** 32/89 = **36%**
 - **Published advisories (NixAudits credited):** 12 — 7 authored by NixAudits · 5 maintainer advisories
 - **Credit invitations accepted:** 197 (reporter credit accepted; visible publicly only once the advisory is published)
 - **CVEs:** 0
@@ -50,16 +50,16 @@ Those are the next publications; the first CVEs will show up in this table the m
 
 ## Track record
 
-191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 105 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 102 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (86)
+    title Decided reports (89)
     "Accepted" : 27
-    "Duplicate" : 33
-    "Rejected / N/A" : 26
+    "Duplicate" : 34
+    "Rejected / N/A" : 28
 ```
 
 ```mermaid
