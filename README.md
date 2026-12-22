@@ -32,9 +32,9 @@
 ## Stats
 
 - **Reports submitted:** 191 across 65 projects
-- **State:** 102 in triage · 20 accepted / draft (fix in progress) · 7 published · 62 closed
-- **Outcomes (89 decided):** **accepted 27 (30%)** · duplicates 34 (38%, 5 folded into a published advisory that credits us) · rejected / N/A 28 (31%)
-- **Success rate (accepted or credited / decided):** 32/89 = **36%**
+- **State:** 101 in triage · 21 accepted / draft (fix in progress) · 7 published · 62 closed
+- **Outcomes (90 decided):** **accepted 28 (31%)** · duplicates 34 (38%, 5 folded into a published advisory that credits us) · rejected / N/A 28 (31%)
+- **Success rate (accepted or credited / decided):** 33/90 = **37%**
 - **Published advisories (NixAudits credited):** 12 — 7 authored by NixAudits · 5 maintainer advisories
 - **Credit invitations accepted:** 197 (reporter credit accepted; visible publicly only once the advisory is published)
 - **CVEs:** 0
@@ -43,21 +43,21 @@
 
 **No CVE assigned yet.** A CVE is requested by the maintainer at publication time (GitHub acts as CNA), so CVEs land together with the public advisories.
 
-**20 reports are already accepted and in draft — fix in progress:** SeaweedFS 7 · Medusa 6 · Duplicati 3 · Netdata 1 · Portainer 1 · Strapi 1 · Umami 1.
+**21 reports are already accepted and in draft — fix in progress:** Medusa 7 · SeaweedFS 7 · Duplicati 3 · Netdata 1 · Portainer 1 · Strapi 1 · Umami 1.
 Those are the next publications; the first CVEs will show up in this table the moment they ship.
 
 **10 CVE requests already submitted** (maintainer asked GitHub, assignment pending): SeaweedFS 7 · Stalwart 2 · Vikunja 1.
 
 ## Track record
 
-191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 102 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 101 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (89)
-    "Accepted" : 27
+    title Decided reports (90)
+    "Accepted" : 28
     "Duplicate" : 34
     "Rejected / N/A" : 28
 ```
@@ -96,7 +96,7 @@ pie showData
 
 | Project | Reports | High | In triage | Accepted | Published |
 |---|---:|---:|---:|---:|---:|
-| Medusa | 11 | 0 | 2 | 6 | 0 |
+| Medusa | 11 | 0 | 1 | 7 | 0 |
 | NocoBase | 8 | 3 | 8 | 0 | 0 |
 | SeaweedFS | 8 | 3 | 1 | 7 | 0 |
 | Directus | 8 | 2 | 0 | 0 | 0 |
