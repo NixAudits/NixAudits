@@ -32,9 +32,9 @@
 ## Stats
 
 - **Reports submitted:** 191 across 65 projects
-- **State:** 101 in triage · 21 accepted / draft (fix in progress) · 7 published · 62 closed
-- **Outcomes (90 decided):** **accepted 28 (31%)** · duplicates 34 (38%, 5 folded into a published advisory that credits us) · rejected / N/A 28 (31%)
-- **Success rate (accepted or credited / decided):** 33/90 = **37%**
+- **State:** 97 in triage · 25 accepted / draft (fix in progress) · 7 published · 62 closed
+- **Outcomes (94 decided):** **accepted 32 (34%)** · duplicates 34 (36%, 5 folded into a published advisory that credits us) · rejected / N/A 28 (30%)
+- **Success rate (accepted or credited / decided):** 37/94 = **39%**
 - **Published advisories (NixAudits credited):** 12 — 7 authored by NixAudits · 5 maintainer advisories
 - **Credit invitations accepted:** 197 (reporter credit accepted; visible publicly only once the advisory is published)
 - **CVEs:** 0
@@ -43,21 +43,21 @@
 
 **No CVE assigned yet.** A CVE is requested by the maintainer at publication time (GitHub acts as CNA), so CVEs land together with the public advisories.
 
-**21 reports are already accepted and in draft — fix in progress:** Medusa 7 · SeaweedFS 7 · Duplicati 3 · Netdata 1 · Portainer 1 · Strapi 1 · Umami 1.
+**25 reports are already accepted and in draft — fix in progress:** Medusa 7 · SeaweedFS 7 · HedgeDoc 4 · Duplicati 3 · Netdata 1 · Portainer 1 · Strapi 1 · Umami 1.
 Those are the next publications; the first CVEs will show up in this table the moment they ship.
 
 **10 CVE requests already submitted** (maintainer asked GitHub, assignment pending): SeaweedFS 7 · Stalwart 2 · Vikunja 1.
 
 ## Track record
 
-191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 101 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 97 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (90)
-    "Accepted" : 28
+    title Decided reports (94)
+    "Accepted" : 32
     "Duplicate" : 34
     "Rejected / N/A" : 28
 ```
@@ -107,7 +107,7 @@ pie showData
 | Misskey | 5 | 0 | 3 | 0 | 0 |
 | Cloudreve | 4 | 1 | 4 | 0 | 0 |
 | Gotenberg | 4 | 1 | 4 | 0 | 0 |
-| HedgeDoc | 4 | 1 | 4 | 0 | 0 |
+| HedgeDoc | 4 | 1 | 0 | 4 | 0 |
 | Rocket.Chat | 4 | 1 | 4 | 0 | 0 |
 | Shiori | 4 | 1 | 4 | 0 | 0 |
 | Stalwart | 4 | 1 | 0 | 3 | 3 |
