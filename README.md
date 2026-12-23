@@ -32,9 +32,9 @@
 ## Stats
 
 - **Reports submitted:** 191 across 65 projects
-- **State:** 97 in triage · 25 accepted / draft (fix in progress) · 7 published · 62 closed
-- **Outcomes (94 decided):** **accepted 32 (34%)** · duplicates 34 (36%, 5 folded into a published advisory that credits us) · rejected / N/A 28 (30%)
-- **Success rate (accepted or credited / decided):** 37/94 = **39%**
+- **State:** 94 in triage · 25 accepted / draft (fix in progress) · 7 published · 65 closed
+- **Outcomes (97 decided):** **accepted 32 (33%)** · duplicates 35 (36%, 5 folded into a published advisory that credits us) · rejected / N/A 30 (31%)
+- **Success rate (accepted or credited / decided):** 37/97 = **38%**
 - **Published advisories (NixAudits credited):** 12 — 7 authored by NixAudits · 5 maintainer advisories
 - **Credit invitations accepted:** 197 (reporter credit accepted; visible publicly only once the advisory is published)
 - **CVEs:** 0
@@ -50,16 +50,16 @@ Those are the next publications; the first CVEs will show up in this table the m
 
 ## Track record
 
-191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 97 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 94 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (94)
+    title Decided reports (97)
     "Accepted" : 32
-    "Duplicate" : 34
-    "Rejected / N/A" : 28
+    "Duplicate" : 35
+    "Rejected / N/A" : 30
 ```
 
 ```mermaid
@@ -97,7 +97,7 @@ pie showData
 | Project | Reports | High | In triage | Accepted | Published |
 |---|---:|---:|---:|---:|---:|
 | Medusa | 11 | 0 | 1 | 7 | 0 |
-| NocoBase | 8 | 3 | 8 | 0 | 0 |
+| NocoBase | 8 | 3 | 5 | 0 | 0 |
 | SeaweedFS | 8 | 3 | 1 | 7 | 0 |
 | Directus | 8 | 2 | 0 | 0 | 0 |
 | Woodpecker CI | 7 | 2 | 7 | 0 | 0 |
