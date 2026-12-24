@@ -32,9 +32,9 @@
 ## Stats
 
 - **Reports submitted:** 191 across 65 projects
-- **State:** 90 in triage · 28 accepted / draft (fix in progress) · 7 published · 66 closed
-- **Outcomes (101 decided):** **accepted 35 (35%)** · duplicates 36 (36%, 5 folded into a published advisory that credits us) · rejected / N/A 30 (30%)
-- **Success rate (accepted or credited / decided):** 40/101 = **40%**
+- **State:** 89 in triage · 28 accepted / draft (fix in progress) · 7 published · 67 closed
+- **Outcomes (102 decided):** **accepted 35 (34%)** · duplicates 37 (36%, 5 folded into a published advisory that credits us) · rejected / N/A 30 (29%)
+- **Success rate (accepted or credited / decided):** 40/102 = **39%**
 - **Published advisories (NixAudits credited):** 12 — 7 authored by NixAudits · 5 maintainer advisories
 - **Credit invitations accepted:** 197 (reporter credit accepted; visible publicly only once the advisory is published)
 - **CVEs:** 0
@@ -50,15 +50,15 @@ Those are the next publications; the first CVEs will show up in this table the m
 
 ## Track record
 
-191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 90 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+191 private vulnerability reports across 65 projects — **30 high / 157 medium**, 89 currently in active triage, 7 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (101)
+    title Decided reports (102)
     "Accepted" : 35
-    "Duplicate" : 36
+    "Duplicate" : 37
     "Rejected / N/A" : 30
 ```
 
@@ -108,7 +108,7 @@ pie showData
 | Cloudreve | 4 | 1 | 4 | 0 | 0 |
 | Gotenberg | 4 | 1 | 4 | 0 | 0 |
 | HedgeDoc | 4 | 1 | 0 | 4 | 0 |
-| Rocket.Chat | 4 | 1 | 4 | 0 | 0 |
+| Rocket.Chat | 4 | 1 | 3 | 0 | 0 |
 | Shiori | 4 | 1 | 4 | 0 | 0 |
 | Stalwart | 4 | 1 | 0 | 3 | 3 |
 | *50 more projects* | 102 | | | | |
