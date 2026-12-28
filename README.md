@@ -41,16 +41,15 @@
 
 ## CVEs
 
-**No CVE assigned yet.** A CVE is requested by the maintainer at publication time (GitHub acts as CNA), so CVEs land together with the public advisories.
-
-**28 reports are already accepted and in draft — fix in progress:** Medusa 7 · SeaweedFS 7 · HedgeDoc 4 · Duplicati 3 · Misskey 3 · Netdata 1 · Portainer 1 · Strapi 1 · Umami 1.
-Those are the next publications; the first CVEs will show up in this table the moment they ship.
+| CVE | Advisory | Project | Severity |
+|---|---|---|---|
+| `CVE-2026-160085` | [GHSA-jx29-p68r-pvh9](https://github.com/portainer/portainer/security/advisories/GHSA-jx29-p68r-pvh9) | Portainer | high |
 
 **10 CVE requests already submitted** (maintainer asked GitHub, assignment pending): SeaweedFS 7 · Stalwart 2 · Vikunja 1.
 
 ## Track record
 
-225 private vulnerability reports across 78 projects — **41 high / 179 medium**, 117 currently in active triage, 11 published. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+225 private vulnerability reports across 78 projects — **41 high / 179 medium**, 117 currently in active triage, 11 published, 1 CVE assigned. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
