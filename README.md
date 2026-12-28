@@ -36,7 +36,7 @@
 - **Outcomes (108 decided):** **accepted 39 (36%)** · duplicates 38 (35%, 5 folded into a published advisory that credits us) · rejected / N/A 31 (29%)
 - **Success rate (accepted or credited / decided):** 44/108 = **41%**
 - **Published advisories (NixAudits credited):** 16 — 11 authored by NixAudits · 5 maintainer advisories
-- **Credit invitations accepted:** 219 (reporter credit accepted; visible publicly only once the advisory is published)
+- **Credit invitations accepted:** 221 (reporter credit accepted; visible publicly only once the advisory is published)
 - **CVEs:** 0
 
 ## CVEs
