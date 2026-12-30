@@ -32,9 +32,9 @@
 ## Stats
 
 - **Reports submitted:** 242 across 83 projects
-- **State:** 130 in triage · 31 accepted / draft (fix in progress) · 11 published · 70 closed
-- **Outcomes (112 decided):** **accepted 42 (38%)** · duplicates 39 (35%, 5 folded into a published advisory that credits us) · rejected / N/A 31 (28%)
-- **Success rate (accepted or credited / decided):** 47/112 = **42%**
+- **State:** 129 in triage · 31 accepted / draft (fix in progress) · 11 published · 71 closed
+- **Outcomes (113 decided):** **accepted 43 (38%)** · duplicates 39 (35%, 5 folded into a published advisory that credits us) · rejected / N/A 31 (27%)
+- **Success rate (accepted or credited / decided):** 48/113 = **42%**
 - **Published advisories (NixAudits credited):** 16 — 11 authored by NixAudits · 5 maintainer advisories
 - **Credit invitations accepted:** 248 (reporter credit accepted; visible publicly only once the advisory is published)
 - **CVEs:** 4
@@ -52,14 +52,14 @@
 
 ## Track record
 
-242 private vulnerability reports across 83 projects — **47 high / 190 medium**, 130 currently in active triage, 11 published, 4 CVE assigned. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+242 private vulnerability reports across 83 projects — **47 high / 190 medium**, 129 currently in active triage, 11 published, 4 CVE assigned. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (112)
-    "Accepted" : 42
+    title Decided reports (113)
+    "Accepted" : 43
     "Duplicate" : 39
     "Rejected / N/A" : 31
 ```
@@ -114,7 +114,7 @@ pie showData
 | Mastodon | 6 | 1 | 4 | 0 | 0 |
 | Gitea | 5 | 1 | 0 | 0 | 0 |
 | Solidtime | 5 | 1 | 5 | 0 | 0 |
-| restic | 5 | 1 | 1 | 3 | 0 |
+| restic | 5 | 1 | 0 | 4 | 0 |
 | Misskey | 5 | 0 | 0 | 3 | 0 |
 | Prometheus | 4 | 2 | 4 | 0 | 0 |
 | SigNoz | 4 | 2 | 4 | 0 | 0 |
