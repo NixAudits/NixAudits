@@ -32,11 +32,11 @@
 ## Stats
 
 - **Reports submitted:** 267 across 91 projects
-- **State:** 153 in triage · 31 accepted / draft (fix in progress) · 11 published · 72 closed
-- **Outcomes (114 decided):** **accepted 43 (38%)** · duplicates 39 (34%, 5 folded into a published advisory that credits us) · rejected / N/A 32 (28%)
-- **Success rate (accepted or credited / decided):** 48/114 = **42%**
+- **State:** 152 in triage · 32 accepted / draft (fix in progress) · 11 published · 72 closed
+- **Outcomes (115 decided):** **accepted 44 (38%)** · duplicates 39 (34%, 5 folded into a published advisory that credits us) · rejected / N/A 32 (28%)
+- **Success rate (accepted or credited / decided):** 49/115 = **43%**
 - **Published advisories (NixAudits credited):** 16 — 11 authored by NixAudits · 5 maintainer advisories
-- **Credit invitations accepted:** 271 (reporter credit accepted; visible publicly only once the advisory is published)
+- **Credit invitations accepted:** 273 (reporter credit accepted; visible publicly only once the advisory is published)
 - **CVEs:** 4
 
 ## CVEs
@@ -52,14 +52,14 @@
 
 ## Track record
 
-267 private vulnerability reports across 91 projects — **56 high / 205 medium**, 153 currently in active triage, 11 published, 4 CVE assigned. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
+267 private vulnerability reports across 91 projects — **56 high / 205 medium**, 152 currently in active triage, 11 published, 4 CVE assigned. No criticals claimed unless fully confirmed; nothing submitted below medium. The public index below lists **published advisories only** — private reports appear here the moment a maintainer publishes them.
 
 ### Outcomes
 
 ```mermaid
 pie showData
-    title Decided reports (114)
-    "Accepted" : 43
+    title Decided reports (115)
+    "Accepted" : 44
     "Duplicate" : 39
     "Rejected / N/A" : 32
 ```
@@ -108,7 +108,7 @@ pie showData
 |---|---:|---:|---:|---:|---:|
 | Medusa | 11 | 0 | 1 | 7 | 0 |
 | NocoBase | 8 | 3 | 5 | 0 | 0 |
-| SeaweedFS | 8 | 3 | 1 | 7 | 0 |
+| SeaweedFS | 8 | 3 | 0 | 8 | 0 |
 | Directus | 8 | 2 | 0 | 0 | 0 |
 | LibreNMS | 7 | 2 | 7 | 0 | 0 |
 | Semaphore | 7 | 2 | 7 | 0 | 0 |
